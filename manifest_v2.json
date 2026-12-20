@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "com.meowl.watersort",
+    "restype": "quick_app",
+    "name": "汽水工坊",
+    "description": "汽水工坊是一个分类不同汽水的游戏 完全免费",
+    "preview": [
+      "media/1000083938.png",
+      "media/1000083933.png",
+      "media/1000083934.png",
+      "media/1000083937.png"
+    ],
+    "icon": "media/1000083930.webp",
+    "cover": "media/1000083888.webp",
+    "author": [
+      {
+        "name": "meowl",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "支持我的开发(我会非常感谢)",
+      "url": "https://afdian.com/a/supernoob",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0",
+      "file_name": "downloads/com.meowl.watersort.release.1.0.rpk",
+      "versionCode": 10
+    },
+    "xmb9p": {
+      "version": "1.0",
+      "file_name": "downloads/com.meowl.watersort.release.1.0.rpk",
+      "versionCode": 10
+    }
+  },
+  "ext": {}
+}
